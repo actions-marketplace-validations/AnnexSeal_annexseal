@@ -1,15 +1,69 @@
 {
-  "catalogVersion": "2026.12.18",
-  "dateReleased": "2026-12-18T19:46:51.5617Z",
-  "count": 1861,
+  "catalogVersion": "2026.12.23",
+  "dateReleased": "2026-12-23T17:48:01.4745Z",
+  "count": 1867,
   "cves": [
+    {
+      "cveId": "CVE-2026-156442",
+      "vendorProject": "Quantum",
+      "product": "CatDV",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "shortDescription": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+      "cveId": "CVE-2026-156441",
+      "vendorProject": "Quantum",
+      "product": "CatDV",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "shortDescription": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+      "cveId": "CVE-2026-125615",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "shortDescription": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+      "cveId": "CVE-2026-144980",
+      "vendorProject": "Six Apart",
+      "product": "Movable Type",
+      "dateAdded": "2026-12-23",
+      "dueDate": "2026-12-26",
+      "shortDescription": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+      "cveId": "CVE-2026-138442",
+      "vendorProject": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "dateAdded": "2026-12-22",
+      "dueDate": "2026-12-25",
+      "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
+    {
+      "cveId": "CVE-2026-145459",
+      "vendorProject": "Apple",
+      "product": "iOS and iPadOS",
+      "dateAdded": "2026-12-22",
+      "dueDate": "2026-12-25",
+      "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+    },
     {
       "cveId": "CVE-2026-152070",
       "vendorProject": "Acronis",
       "product": "Acronis Backup",
       "dateAdded": "2026-12-18",
       "dueDate": "2027-01-01",
-      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
       "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
     },
     {
@@ -163,7 +217,7 @@
       "dateAdded": "2026-12-16",
       "dueDate": "2026-12-19",
       "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
-      "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
+      "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
     },
     {
       "cveId": "CVE-2026-86934",
@@ -1521,7 +1575,7 @@
       "product": "Starlette",
       "dateAdded": "2026-09-02",
       "dueDate": "2026-09-16",
-      "shortDescription": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chaned with CVE-2026-42271.",
+      "shortDescription": "Kludex Starlette contains a HTTP request/response smuggling vulnerability that could allow attackers to inject paths into the host part, prepending the actual path leading to issues such as authentication bypass when the authentication depends on the reconstructed URL’s path. This vulnerability could be chained with CVE-2026-42271.",
       "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
     },
     {
@@ -2562,7 +2616,7 @@
     {
       "cveId": "CVE-2026-20122",
       "vendorProject": "Cisco",
-      "product": "Catalyst SD-WAN Manger",
+      "product": "Catalyst SD-WAN Manager",
       "dateAdded": "2026-04-20",
       "dueDate": "2026-04-23",
       "shortDescription": "Cisco Catalyst SD-WAN Manager contains an incorrect use of privileged APIs vulnerability due to improper file handling on the API interface of an affected system. An attacker could exploit this vulnerability by uploading a malicious file on the local file system. A successful exploit could allow the attacker to overwrite arbitrary files on the affected system and gain vmanage user privileges.",
@@ -4164,19 +4218,19 @@
     {
       "cveId": "CVE-2025-8876",
       "vendorProject": "N-able",
-      "product": "N-Central",
+      "product": "N-central",
       "dateAdded": "2025-08-13",
       "dueDate": "2025-08-20",
-      "shortDescription": "N-able N-Central contains a command injection vulnerability via improper sanitization of user input.",
+      "shortDescription": "N-able N-central contains a command injection vulnerability via improper sanitization of user input.",
       "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
     },
     {
       "cveId": "CVE-2025-8875",
       "vendorProject": "N-able",
-      "product": "N-Central",
+      "product": "N-central",
       "dateAdded": "2025-08-13",
       "dueDate": "2025-08-20",
-      "shortDescription": "N-able N-Central contains an insecure deserialization vulnerability that could lead to command execution.",
+      "shortDescription": "N-able N-central contains an insecure deserialization vulnerability that could lead to command execution.",
       "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
     },
     {
@@ -9324,7 +9378,7 @@
       "product": "Kernel",
       "dateAdded": "2022-09-15",
       "dueDate": "2022-10-06",
-      "shortDescription": "Linux kernel fails to check all 64 bits of attr.config passed by user space, resulting to out-of-bounds access of the perf_swevent_enabled array in sw_perf_event_destroy(). Explotation allows for privilege escalation.",
+      "shortDescription": "Linux kernel fails to check all 64 bits of attr.config passed by user space, resulting to out-of-bounds access of the perf_swevent_enabled array in sw_perf_event_destroy(). Exploitation allows for privilege escalation.",
       "requiredAction": "Apply updates per vendor instructions."
     },
     {
@@ -10026,7 +10080,7 @@
       "product": "PowerPoint",
       "dateAdded": "2022-06-08",
       "dueDate": "2022-06-22",
-      "shortDescription": "Microsoft PowerPoint contains a buffer overflow vulnerability that alllows for remote code execution.",
+      "shortDescription": "Microsoft PowerPoint contains a buffer overflow vulnerability that allows for remote code execution.",
       "requiredAction": "Apply updates per vendor instructions."
     },
     {
@@ -10305,7 +10359,7 @@
       "product": "Internet Explorer",
       "dateAdded": "2022-05-25",
       "dueDate": "2022-06-15",
-      "shortDescription": "Microsoft Internet Explorer cotains an unspecified vulnerability that allows remote attackers to gain privileges via a crafted web site.",
+      "shortDescription": "Microsoft Internet Explorer contains an unspecified vulnerability that allows remote attackers to gain privileges via a crafted web site.",
       "requiredAction": "Apply updates per vendor instructions."
     },
     {
@@ -11475,7 +11529,7 @@
       "product": "Internet Explorer",
       "dateAdded": "2022-03-28",
       "dueDate": "2022-04-18",
-      "shortDescription": "The Microsoft JScript nd VBScript engines, as used in Internet Explorer and other products, allow attackers to execute remote code or cause a denial of service (memory corruption) via a crafted web site.",
+      "shortDescription": "The Microsoft JScript and VBScript engines, as used in Internet Explorer and other products, allow attackers to execute remote code or cause a denial of service (memory corruption) via a crafted web site.",
       "requiredAction": "Apply updates per vendor instructions."
     },
     {
@@ -12705,7 +12759,7 @@
     {
       "cveId": "CVE-2017-6744",
       "vendorProject": "Cisco",
-      "product": "IOS software",
+      "product": "IOS Software",
       "dateAdded": "2022-03-03",
       "dueDate": "2022-03-24",
       "shortDescription": "The Simple Network Management Protocol (SNMP) subsystem of Cisco IOS 1 contains a vulnerability that could allow an authenticated, remote attacker to remotely execute code on an affected system or cause an affected system to reload. An attacker could exploit these vulnerabilities by sending a crafted SNMP packet to an affected system via IPv4 or IPv6.",
@@ -12858,7 +12912,7 @@
     {
       "cveId": "CVE-2017-12231",
       "vendorProject": "Cisco",
-      "product": "IOS software",
+      "product": "IOS Software",
       "dateAdded": "2022-03-03",
       "dueDate": "2022-03-24",
       "shortDescription": "A vulnerability in the implementation of Network Address Translation (NAT) functionality in Cisco IOS could allow an unauthenticated, remote attacker to cause a denial of service.",
@@ -13605,10 +13659,10 @@
     {
       "cveId": "CVE-2021-20038",
       "vendorProject": "SonicWall",
-      "product": "SMA 100 Appliances",
+      "product": "SMA100 Appliances",
       "dateAdded": "2022-01-28",
       "dueDate": "2022-02-11",
-      "shortDescription": "SonicWall SMA 100 devies are vulnerable to an unauthenticated stack-based buffer overflow vulnerability where exploitation can result in code execution.",
+      "shortDescription": "SonicWall SMA100 devies are vulnerable to an unauthenticated stack-based buffer overflow vulnerability where exploitation can result in code execution.",
       "requiredAction": "Apply updates per vendor instructions."
     },
     {
@@ -14121,7 +14175,7 @@
       "product": "Apache",
       "dateAdded": "2021-12-01",
       "dueDate": "2021-12-15",
-      "shortDescription": "A crafted request uri-path can cause mod_proxy to forward the request to an origin server choosen by the remote user. This issue affects Apache HTTP Server 2.4.48 and earlier.",
+      "shortDescription": "A crafted request uri-path can cause mod_proxy to forward the request to an origin server chosen by the remote user. This issue affects Apache HTTP Server 2.4.48 and earlier.",
       "requiredAction": "Apply updates per vendor instructions."
     },
     {
@@ -14874,10 +14928,10 @@
     {
       "cveId": "CVE-2018-7600",
       "vendorProject": "Drupal",
-      "product": "Drupal Core",
+      "product": "Drupal core",
       "dateAdded": "2021-11-03",
       "dueDate": "2022-05-03",
-      "shortDescription": "Drupal Core contains a remote code execution vulnerability that could allow an attacker to exploit multiple attack vectors on a Drupal site, resulting in complete site compromise.",
+      "shortDescription": "Drupal core contains a remote code execution vulnerability that could allow an attacker to exploit multiple attack vectors on a Drupal site, resulting in complete site compromise.",
       "requiredAction": "Apply updates per vendor instructions."
     },
     {
